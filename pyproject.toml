@@ -1,11 +1,21 @@
 [project]
-name = "blank-app-template"
+name = "twitter-sentiment-analysis-streamlit"
 version = "0.1.0"
-description = "A simple Streamlit app template."
+description = "Application Streamlit d'analyse de sentiments de tweets."
 readme = "README.md"
-requires-python = ">=3.14"
+requires-python = ">=3.10"
 dependencies = [
     "streamlit>=1.61.1",
+    "pandas>=2.2",
+    "numpy>=2.0",
+    "matplotlib>=3.9",
+    "seaborn>=0.13",
+    "scipy>=1.11",
+    "nltk>=3.8",
+    "wordcloud>=1.9",
+    "joblib>=1.4",
+    "scikit-learn>=1.5",
+    "xgboost>=2.0",
 ]
 
 [tool.uv]
